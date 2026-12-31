@@ -1,5 +1,7 @@
 # Holiday Atlas
 
+**Live application:** https://holiday-atlas-22faris.onrender.com/
+
 [![CI](https://github.com/22faris/Assignment12_Faris_Demirovic/actions/workflows/ci.yml/badge.svg)](https://github.com/22faris/Assignment12_Faris_Demirovic/actions/workflows/ci.yml)
 
 Explore public holidays in six European countries. The browser calls our PHP endpoint, which fetches data from Nager.Date and returns a compact JSON response.

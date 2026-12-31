@@ -35,4 +35,4 @@ Open http://localhost:8080. The server uses the PORT environment variable when p
 
 ## Red run (not deployed)
 
-Deployment verification pending.
+[Failed CI run](https://github.com/22faris/Assignment12_Faris_Demirovic/actions/runs/52986278936) intentionally changes an expected test value. Render kept commit 4942001 live, as confirmed by the health endpoint and deployment history. The following commit restores the test.

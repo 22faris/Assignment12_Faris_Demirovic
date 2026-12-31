@@ -11,7 +11,7 @@ $tests = [
         ];
         $expected = [
             ['date' => '2027-01-01', 'name' => "New Year's Day", 'localName' => 'Nova Godina'],
-            ['date' => '2027-05-01', 'name' => 'Labour Day', 'localName' => 'Incorrect test value'],
+            ['date' => '2027-05-01', 'name' => 'Labour Day', 'localName' => 'Praznik rada'],
         ];
         if (Holidays::summarize($raw) !== $expected) {
             throw new RuntimeException('Unexpected summary.');

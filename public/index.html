@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Holiday Atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">PUBLIC HOLIDAY CALENDAR</p>
+    <h1>Holiday Atlas</h1>
+    <p class="intro">Explore public holidays across six European countries.</p>
+    <form id="search">
+      <label for="country">Country</label>
+      <div class="controls">
+        <select id="country">
+          <option value="BA">Bosnia and Herzegovina</option>
+          <option value="HR">Croatia</option>
+          <option value="RS">Serbia</option>
+          <option value="DE">Germany</option>
+          <option value="AT">Austria</option>
+          <option value="SI">Slovenia</option>
+        </select>
+        <label for="year">Year</label>
+        <input id="year" type="number" min="2000" max="2100" value="2027" required>
+        <button>Explore</button>
+      </div>
+    </form>
+    <p id="message" role="status" aria-live="polite"></p>
+    <section id="card" hidden>
+      <h2 id="heading"></h2>
+      <ul id="holidays"></ul>
+    </section>
+    <footer>Holiday data from Nager.Date</footer>
+  </main>
+</body>
+</html>
